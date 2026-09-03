@@ -1,2 +1,2 @@
 # Plates_predation
-code underlying manuscript on lateral plate evolution
+code and data underlying manuscript on lateral plate evolution (Varey & Rennnison Canadian Journal of Zoology) 
